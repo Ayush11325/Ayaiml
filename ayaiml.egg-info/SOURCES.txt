@@ -1,0 +1,9 @@
+README.md
+setup.py
+ayaiml/__init__.py
+ayaiml/core.py
+ayaiml.egg-info/PKG-INFO
+ayaiml.egg-info/SOURCES.txt
+ayaiml.egg-info/dependency_links.txt
+ayaiml.egg-info/requires.txt
+ayaiml.egg-info/top_level.txt
